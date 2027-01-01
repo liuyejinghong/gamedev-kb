@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 40,
+  "entry_count": 41,
   "entries": [
     {
       "id": "mv-adapter",
@@ -573,6 +573,28 @@
       "updated": "2027-01-01",
       "summary": "避免“桌面浏览器跑绿、手机真机白屏/全哑/遮挡”的 5 项硬检清单：单 WebGL 上下文、沙箱全局对象、胶囊/灵动岛安全区、iPhone 静音键音频兜底与 4 MB 主包体积红线。",
       "path": "entries/pipelines/mobile-webgl-survival-checklist.md"
+    },
+    {
+      "id": "pom-self-shadow-terrain-webgpu",
+      "title": "6+4 步轻量化视差遮挡映射（POM）+ 模糊高度图动态自阴影（地表零几何立体化）",
+      "kind": "pipeline",
+      "license": "Public-Algorithm-Concept-Only",
+      "stage": [
+        "engine-terrain",
+        "engine-lighting"
+      ],
+      "tags": [
+        "webgpu",
+        "terrain",
+        "optimization",
+        "pipeline"
+      ],
+      "sources": [
+        "https://guillerming.es/blog/flat-cobbles"
+      ],
+      "updated": "2027-01-01",
+      "summary": "拆解 WebGPU 地表低开销立体化配方：零新增三角形，仅靠 Albedo + Height 图做 6 步视线 POM + 4 步太阳方向模糊高度图软自阴影，实测 M1 Pro 平视 +0.2ms / 满屏俯视 +0.7ms；原项目闭源，仅按公有经典图形学算法在 TSL 中独立实现，并须做好距离衰减与未开 TAA 时的防闪烁替代。",
+      "path": "entries/pipelines/pom-self-shadow-terrain-webgpu.md"
     },
     {
       "id": "single-toggle-lookdev-calibration",
