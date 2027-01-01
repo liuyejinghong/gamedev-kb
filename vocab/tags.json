@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "tags": {
+    "threejs": "Three.js 3D 引擎与生态",
+    "webgpu": "WebGPU / TSL 着色器与渲染管线",
+    "water": "水体、海洋、焦散与流体模拟",
+    "terrain": "地形、地表、植被与微缩造景",
+    "weather": "天气、气候曲线、雾效与大气",
+    "vfx": "粒子、体积雾、火焰、草浪等视觉特效",
+    "physics": "刚体碰撞、射线拾取与物理引擎",
+    "audio": "音效、BGM、空间音频与响度处理",
+    "assets-3d": "免费商用 3D 模型、角色与扫描母材",
+    "assets-2d": "2D 精灵图、UI 套件、图标与 LUT/HDRI",
+    "stylized": "迪士尼/皮克斯/手绘风格化美术与着色",
+    "ai-3d": "多视角 AI 3D 生成与纹理重绘工具",
+    "blender": "Blender 雕刻、烘焙与批处理管线",
+    "optimization": "GLB/KTX2/WebP/Meshopt 压缩与跨端性能",
+    "multiplayer": "P2P 联机与多人交互",
+    "desktop-native": "轻量原生桌面端/动态壁纸打包运行时",
+    "pipeline": "独立游戏工业制作方法论与 QA 门禁",
+    "license-risk": "商用版权红线、地域限制与拉黑排雷",
+    "cc0": "CC0 免署名可商用公共领域资源",
+    "mit-apache": "MIT / Apache-2.0 / Zlib 商业友好开源代码"
+  }
+}

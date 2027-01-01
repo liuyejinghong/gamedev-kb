@@ -1,0 +1,22 @@
+name: KB Lint & Retrieval Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run schema, privacy & artifact sync lint
+        run: python3 scripts/kb.py lint
+      - name: Smoke test query & show
+        run: |
+          python3 scripts/kb.py query "水体" --top 3 --json
+          python3 scripts/kb.py query "压缩" --top 3 --json
+          python3 scripts/kb.py show cozywater > /dev/null

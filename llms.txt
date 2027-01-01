@@ -1,0 +1,25 @@
+# gamedev-kb — AI Agent Retrieval Guide
+
+Curated, license-verified indie game development knowledge base (Web3D/Three.js, WebGPU water/VFX, free commercial 3D/2D/audio assets, stylized production pipelines, and license blacklist).
+
+## Progressive Retrieval Protocol (DO NOT load all files into context)
+1. Query metadata first (low token, stdlib-only, supports Chinese/English synonyms):
+   python3 scripts/kb.py query "<keywords>" --top 5 --json
+2. Read ONLY the top 1-3 matched cards in full:
+   python3 scripts/kb.py show <entry-id>
+3. Always cite the entry `id`, `path`, and verified `license` in your answer.
+4. If querying remotely without running Python, read `index.json` first, select 1-3 `path` values, then fetch only those Markdown files.
+
+## Quick Metadata
+- Total entries: 32
+- Metadata index: index.json
+- Human catalog: INDEX.md
+- Controlled tags: vocab/tags.json
+- Synonyms: vocab/synonyms.json
+- Available tags: ai-3d, assets-2d, assets-3d, audio, blender, cc0, desktop-native, license-risk, mit-apache, multiplayer, optimization, physics, pipeline, stylized, terrain, threejs, vfx, water, weather, webgpu
+
+## Critical License Blacklist (Check before recommending tools)
+- hunyuan3d-open-weights-geo-ban: 开源权重版 Hunyuan3D-2/2.1（含 Paint）原版协议明确排除欧盟、英国与韩国，并禁止在排除地域分发其生成产物（Output）；面向全球发行禁用自托管开源权重，须改用云端商用 API 或 MIT/Apache-2.0 方案。 (entries/blacklist/hunyuan3d-open-weights-geo-ban.md)
+- lygia-prosperity-license: lygia 使用 Prosperity Public License 3.0.0，非商用免费但商用仅限 30 天试用，严禁未经商业授权直接引入商业游戏仓库。 (entries/blacklist/lygia-prosperity-license.md)
+- sand3d-dust-nc-weights: Sand3D 仅程序化代码(Apache-2.0)与资产数据集(CC BY 4.0)可商用且仅达 CAD 灰盒水准；其配套 Dust AI 权重为 CC BY-NC 4.0 严禁商用。 (entries/blacklist/sand3d-dust-nc-weights.md)
+- wfc-sample-images-non-mit: WaveFunctionCollapse 算法代码本体为 MIT 可商用，但 README/LICENSE 明确注明仓库自带示例图片与 tile 素材不受 MIT 覆盖，商用严禁直接复用示例图。 (entries/blacklist/wfc-sample-images-non-mit.md)

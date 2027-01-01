@@ -1,0 +1,674 @@
+{
+  "schema_version": "1.0",
+  "entry_count": 32,
+  "entries": [
+    {
+      "id": "mv-adapter",
+      "title": "huanngzh/MV-Adapter — 开源多视角一致 3D 手绘风格化纹理重绘（Colab T4 可跑）",
+      "kind": "asset",
+      "license": "Apache-2.0",
+      "stage": [
+        "asset-production"
+      ],
+      "tags": [
+        "ai-3d",
+        "stylized",
+        "blender",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/huanngzh/MV-Adapter"
+      ],
+      "updated": "2027-01-01",
+      "summary": "ICCV 2025 开源多视角一致 3D 贴图生成与重绘管线（Apache-2.0，1.3k★），10–14GB 显存可跑免费 Colab T4，配 RealESRGAN + LaMa 补洞，适合将干净白模重绘为统一手绘风格 Albedo。",
+      "path": "entries/assets/mv-adapter.md"
+    },
+    {
+      "id": "openassets",
+      "title": "OpenAssets (OpenVFX / Ant Games) — 21.6 万+ 免署名 CC0 全品类游戏素材库",
+      "kind": "asset",
+      "license": "CC0-1.0",
+      "stage": [
+        "asset-sourcing",
+        "lookdev-tuning",
+        "gameplay-audio"
+      ],
+      "tags": [
+        "cc0",
+        "assets-2d",
+        "assets-3d",
+        "audio",
+        "stylized"
+      ],
+      "sources": [
+        "https://openvfx.ai/zh/assets/",
+        "https://github.com/open-era/OpenAssets"
+      ],
+      "updated": "2027-01-01",
+      "summary": "全库实核 CC0 1.0 免署名可商用（21.6 万+ 文件）：含 6,503 音效、614 配乐、752 个 .cube 3D LUT、608 个 .hdr IBL、1.27 万 UI 套件与 5,909 免 Draco GLB；支持免登单件直链与免费 MCP，严禁整库下载占盘。",
+      "path": "entries/assets/openassets.md"
+    },
+    {
+      "id": "opengame-gcd-kimodo",
+      "title": "OpenGame GCD (2,375 绑骨人形) + NVIDIA Kimodo (AI 动捕)",
+      "kind": "asset",
+      "license": "OpenGame-GCD-Free / Apache-2.0",
+      "stage": [
+        "asset-sourcing"
+      ],
+      "tags": [
+        "assets-3d",
+        "ai-3d",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://opengame.io/gcd",
+        "https://github.com/nv-tlabs/kimodo"
+      ],
+      "updated": "2027-01-01",
+      "summary": "免费商用 2,375 个带 Mixamo 骨架人形角色与 168 动作（免 Key MCP），搭配 Apache-2.0 的 NVIDIA Kimodo 文本/路径 AI 动捕，适合人形动作/冒险/滑雪/NPC 品类。",
+      "path": "entries/assets/opengame-gcd-kimodo.md"
+    },
+    {
+      "id": "quixel-megascans-polyhaven",
+      "title": "Quixel Megascans (Fab) & Poly Haven — 写实扫描母材与 CC0 HDRI/桌木库",
+      "kind": "asset",
+      "license": "Fab-Standard-Free / CC0-1.0",
+      "stage": [
+        "asset-sourcing"
+      ],
+      "tags": [
+        "cc0",
+        "assets-3d",
+        "assets-2d",
+        "terrain",
+        "blender"
+      ],
+      "sources": [
+        "https://www.fab.com/sellers/Quixel%20Megascans",
+        "https://polyhaven.com/"
+      ],
+      "updated": "2027-01-01",
+      "summary": "免费商用扫描母材与 HDRI 首选（Megascans Fab Standard 不锁 Unreal；Poly Haven 全 CC0）；用于风格化建筑前必须做频率分离去高频写实噪点。",
+      "path": "entries/assets/quixel-megascans-polyhaven.md"
+    },
+    {
+      "id": "sketchfab-stylized-cabins",
+      "title": "Sketchfab Staffpicked 免费商用真人手雕风格化建筑母件精选",
+      "kind": "asset",
+      "license": "CC-BY-4.0",
+      "stage": [
+        "asset-sourcing"
+      ],
+      "tags": [
+        "assets-3d",
+        "stylized",
+        "blender"
+      ],
+      "sources": [
+        "https://sketchfab.com/3d-models/sea-house-bc4782005e9646fb9e6e18df61bfd28d",
+        "https://sketchfab.com/3d-models/cabin-on-the-edge-f37c87c9bf2d417d927f8859e057eacb",
+        "https://sketchfab.com/3d-models/the-lighthouse-1a85945dd2a840f594bf6cb003176a54"
+      ],
+      "updated": "2027-01-01",
+      "summary": "经 API 与目视核验的 CC BY 4.0 真人手雕风格化海边/童话建筑母件（Sea House / Cabin On The Edge / The Lighthouse），可免费商用与拆件重组（须署名）。",
+      "path": "entries/assets/sketchfab-stylized-cabins.md"
+    },
+    {
+      "id": "hunyuan3d-open-weights-geo-ban",
+      "title": "[拉黑] Hunyuan3D-2 / 2.1 自托管开源权重 — EU/UK/KR 地域与产物商业禁令",
+      "kind": "blacklist",
+      "license": "Tencent-Community-Restricted",
+      "stage": [
+        "compliance"
+      ],
+      "tags": [
+        "license-risk",
+        "ai-3d"
+      ],
+      "sources": [
+        "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE"
+      ],
+      "updated": "2027-01-01",
+      "summary": "开源权重版 Hunyuan3D-2/2.1（含 Paint）原版协议明确排除欧盟、英国与韩国，并禁止在排除地域分发其生成产物（Output）；面向全球发行禁用自托管开源权重，须改用云端商用 API 或 MIT/Apache-2.0 方案。",
+      "path": "entries/blacklist/hunyuan3d-open-weights-geo-ban.md"
+    },
+    {
+      "id": "lygia-prosperity-license",
+      "title": "[拉黑] patriciogonzalezvivo/lygia — Prosperity 3.0 商用仅 30 天试用",
+      "kind": "blacklist",
+      "license": "Prosperity-3.0.0",
+      "stage": [
+        "compliance"
+      ],
+      "tags": [
+        "license-risk",
+        "vfx"
+      ],
+      "sources": [
+        "https://github.com/patriciogonzalezvivo/lygia"
+      ],
+      "updated": "2027-01-01",
+      "summary": "lygia 使用 Prosperity Public License 3.0.0，非商用免费但商用仅限 30 天试用，严禁未经商业授权直接引入商业游戏仓库。",
+      "path": "entries/blacklist/lygia-prosperity-license.md"
+    },
+    {
+      "id": "sand3d-dust-nc-weights",
+      "title": "[排雷] Sandflow-ai/sand3d — Dust AI 权重为 CC BY-NC 4.0 禁止商用",
+      "kind": "blacklist",
+      "license": "Apache-2.0 / CC-BY-NC-4.0",
+      "stage": [
+        "compliance"
+      ],
+      "tags": [
+        "license-risk",
+        "ai-3d",
+        "assets-3d"
+      ],
+      "sources": [
+        "https://github.com/Sandflow-ai/sand3d"
+      ],
+      "updated": "2027-01-01",
+      "summary": "Sand3D 仅程序化代码(Apache-2.0)与资产数据集(CC BY 4.0)可商用且仅达 CAD 灰盒水准；其配套 Dust AI 权重为 CC BY-NC 4.0 严禁商用。",
+      "path": "entries/blacklist/sand3d-dust-nc-weights.md"
+    },
+    {
+      "id": "wfc-sample-images-non-mit",
+      "title": "[排雷] mxgmn/WaveFunctionCollapse — 仓库示例图不含在 MIT 授权内",
+      "kind": "blacklist",
+      "license": "MIT-Code-Only",
+      "stage": [
+        "compliance"
+      ],
+      "tags": [
+        "license-risk",
+        "terrain",
+        "assets-2d"
+      ],
+      "sources": [
+        "https://github.com/mxgmn/WaveFunctionCollapse"
+      ],
+      "updated": "2027-01-01",
+      "summary": "WaveFunctionCollapse 算法代码本体为 MIT 可商用，但 README/LICENSE 明确注明仓库自带示例图片与 tile 素材不受 MIT 覆盖，商用严禁直接复用示例图。",
+      "path": "entries/blacklist/wfc-sample-images-non-mit.md"
+    },
+    {
+      "id": "camera-controls",
+      "title": "yomotsu/camera-controls — 阻尼平滑 3D 运镜与防穿底控制",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "gameplay-core"
+      ],
+      "tags": [
+        "threejs",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/yomotsu/camera-controls"
+      ],
+      "updated": "2027-01-01",
+      "summary": "MIT 协议 Three.js 阻尼相机控制器，支持平滑飞镜特写、惯性阻尼轨道缩放与严格防穿地边界。",
+      "path": "entries/engines/camera-controls.md"
+    },
+    {
+      "id": "gltf-transform",
+      "title": "donmccurdy/glTF-Transform — glTF/GLB 体积与移动端显存（VRAM）优化管线",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "release-optimization"
+      ],
+      "tags": [
+        "threejs",
+        "optimization",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/donmccurdy/glTF-Transform"
+      ],
+      "updated": "2027-01-01",
+      "summary": "MIT 开源 glTF 2.0 读写与优化 CLI/SDK（v4.5.1），支持去重、Meshopt/Draco、WebP 与 KTX2(UASTC/ETC1S)；注意 WebP 仅压下载体积，降移动端显存必须用 KTX2。",
+      "path": "entries/engines/gltf-transform.md"
+    },
+    {
+      "id": "howler-js",
+      "title": "goldfire/howler.js — Web 3D 空间音频与移动端解锁总控",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "gameplay-audio"
+      ],
+      "tags": [
+        "audio",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/goldfire/howler.js"
+      ],
+      "updated": "2027-01-01",
+      "summary": "25.5k★ MIT Web 音频标准库，解决 BGM 淡入淡出、3D 空间距离衰减与 iOS 音频解锁，推荐配合 ffmpeg 响度标准化与多变体音效防洗脑。",
+      "path": "entries/engines/howler-js.md"
+    },
+    {
+      "id": "jolt-physics",
+      "title": "jrouwe/JoltPhysics — 高性能 3D 物理引擎",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "gameplay-physics"
+      ],
+      "tags": [
+        "physics",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/jrouwe/JoltPhysics"
+      ],
+      "updated": "2027-01-01",
+      "summary": "14k★ 顶级 MIT 3D 物理引擎，多核与复杂网格碰撞极稳，适合中大型 3D 动作、载具与滑雪物理（支持 WASM/原生）。",
+      "path": "entries/engines/jolt-physics.md"
+    },
+    {
+      "id": "lil-gui",
+      "title": "georgealways/lil-gui — 单开关逐层 Look-Dev 实时调参面板",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "lookdev-tuning"
+      ],
+      "tags": [
+        "threejs",
+        "pipeline",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/georgealways/lil-gui"
+      ],
+      "updated": "2027-01-01",
+      "summary": "轻量 MIT 实时参数面板，用于在独立实验室中逐层开关和微调太阳角、水色、雾效与 Bloom，调定后导出 JSON 预设。",
+      "path": "entries/engines/lil-gui.md"
+    },
+    {
+      "id": "procedural-island-skills",
+      "title": "proyecto26/procedural-island-skills — Three.js 0.188 WebGPU 跨端避坑与确定性种子架构",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "release-optimization"
+      ],
+      "tags": [
+        "threejs",
+        "webgpu",
+        "terrain",
+        "optimization",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/proyecto26/procedural-island-skills"
+      ],
+      "updated": "2027-01-01",
+      "summary": "MIT 种子化岛屿引擎，核心可复用价值在于 recipe+seed 确定性解耦、Safari WebGPU 性能与 HDR AA 特性检测回退 WebGL2，以及 pipeline.prepare 离屏预编译防首帧卡顿。",
+      "path": "entries/engines/procedural-island-skills.md"
+    },
+    {
+      "id": "procedural-terrains",
+      "title": "ZyFou/ProceduralTerrains 2.0 — Three.js 微缩地形与 GLB 底模生成器",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "engine-terrain",
+        "asset-blockout"
+      ],
+      "tags": [
+        "threejs",
+        "terrain",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/ZyFou/ProceduralTerrains"
+      ],
+      "updated": "2027-01-01",
+      "summary": "Three.js 地形生成器 2.0（MIT），内置 Mini Diorama（悬崖海湾/小岛/山湖微缩造景预设）、风格化水体焦散与直接导出 GLB，极适合新场景灰模与地形底模打样。",
+      "path": "entries/engines/procedural-terrains.md"
+    },
+    {
+      "id": "rapier",
+      "title": "dimforge/rapier — Rust/WASM 高稳 2D & 3D 刚体物理引擎",
+      "kind": "engine",
+      "license": "Apache-2.0",
+      "stage": [
+        "gameplay-physics"
+      ],
+      "tags": [
+        "physics",
+        "threejs",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/dimforge/rapier"
+      ],
+      "updated": "2027-01-01",
+      "summary": "Apache-2.0 商业友好 2D/3D Rust+WASM 刚体物理引擎；注意旧仓 rapier.js 已迁回主仓 typescript/ 目录。",
+      "path": "entries/engines/rapier.md"
+    },
+    {
+      "id": "three-mesh-bvh",
+      "title": "gkjohnson/three-mesh-bvh — 复杂网格高速射线拾取与碰撞加速",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "gameplay-physics"
+      ],
+      "tags": [
+        "threejs",
+        "physics",
+        "optimization",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/gkjohnson/three-mesh-bvh"
+      ],
+      "updated": "2027-01-01",
+      "summary": "3.7k★ MIT 必备加速库，大幅提升 Three.js 复杂地形点击拾取、道具精准落点接地与相机防穿墙性能。",
+      "path": "entries/engines/three-mesh-bvh.md"
+    },
+    {
+      "id": "threejs-webgpu",
+      "title": "mrdoob/three.js (r185+ WebGPURenderer + TSL RenderPipeline)",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "engine-core"
+      ],
+      "tags": [
+        "threejs",
+        "webgpu",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/mrdoob/three.js"
+      ],
+      "updated": "2027-01-01",
+      "summary": "Web3D 主力引擎，r185+ 原生 WebGPURenderer 与 TSL 节点管线自带 AgX、GTAO、DoF、Bloom、TRAA 并支持平滑回退 WebGL2。",
+      "path": "entries/engines/threejs-webgpu.md"
+    },
+    {
+      "id": "threepipe",
+      "title": "repalash/threepipe — 开箱级摄影棚与 SSGI/移轴景深渲染框架",
+      "kind": "engine",
+      "license": "Apache-2.0",
+      "stage": [
+        "engine-core"
+      ],
+      "tags": [
+        "threejs",
+        "stylized",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/repalash/threepipe"
+      ],
+      "updated": "2027-01-01",
+      "summary": "Apache-2.0 免费商用 Web3D 高质感框架，开箱自带 SSGI、SSAO、SSR、移轴景深、软接触影与桌面舞台插件（基于 three-modded WebGL2）。",
+      "path": "entries/engines/threepipe.md"
+    },
+    {
+      "id": "threert",
+      "title": "meshy-dev/ThreeRT — Three.js 原生 Metal/光追桌面与壁纸运行时",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "release-desktop"
+      ],
+      "tags": [
+        "threejs",
+        "desktop-native",
+        "optimization",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/meshy-dev/ThreeRT"
+      ],
+      "updated": "2027-01-01",
+      "summary": "1.17k★ MIT 原生运行时，体积比 Electron 小约 45 倍，可直接将 Three.js 场景打包为 macOS Apple Silicon 原生桌面应用或动态壁纸。",
+      "path": "entries/engines/threert.md"
+    },
+    {
+      "id": "trystero",
+      "title": "dmotz/trystero — 零服务器 WebRTC P2P 多人联机",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "gameplay-multiplayer"
+      ],
+      "tags": [
+        "multiplayer",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/dmotz/trystero"
+      ],
+      "updated": "2027-01-01",
+      "summary": "3k★ MIT 无中心服务器浏览器端 P2P 联机库，适合好友串门、双人协作、派对/桌游小游戏极速原型验证。",
+      "path": "entries/engines/trystero.md"
+    },
+    {
+      "id": "single-toggle-lookdev-calibration",
+      "title": "单开关逐层定标法与零历史「只挑缺点」盲审（RSI 双向闭环）",
+      "kind": "pipeline",
+      "license": "MIT",
+      "stage": [
+        "lookdev-tuning",
+        "qa-gate"
+      ],
+      "tags": [
+        "pipeline",
+        "threejs",
+        "webgpu"
+      ],
+      "sources": [
+        "https://github.com/georgealways/lil-gui"
+      ],
+      "updated": "2027-01-01",
+      "summary": "防止调光改脏与内部自嗨放水的核心 QA 方法论：每次只调 1 个效果开关并做同机位对照；审片必用零历史独立视角只列缺点；连修 2 轮不过立即熔断换路，跑通好招立刻提拔固化。",
+      "path": "entries/pipelines/single-toggle-lookdev-calibration.md"
+    },
+    {
+      "id": "stylized-3d-lookdev-pipeline",
+      "title": "高审美风格化 3D 资产 4 步 AI 工业路径（对标 Sea House 与现代迪士尼 3D）",
+      "kind": "pipeline",
+      "license": "MIT",
+      "stage": [
+        "asset-production",
+        "lookdev-tuning"
+      ],
+      "tags": [
+        "pipeline",
+        "stylized",
+        "ai-3d",
+        "blender"
+      ],
+      "sources": [
+        "https://github.com/huanngzh/MV-Adapter",
+        "https://sketchfab.com/3d-models/sea-house-bc4782005e9646fb9e6e18df61bfd28d"
+      ],
+      "updated": "2027-01-01",
+      "summary": "解决“面数高却像塑料积木”的 4 步实测路径：纯平光四视图去影定审美 → 商用多视角 AI 3D 不毁模出大形（禁代码硬拼）→ Blender 风格化统一烘焙（AO+Curvature+Z渐变+Kuwahara，可选 MV-Adapter）→ 零历史盲审。",
+      "path": "entries/pipelines/stylized-3d-lookdev-pipeline.md"
+    },
+    {
+      "id": "tier0-zero-local-storage",
+      "title": "大体积资产库 Tier 0 零本地占盘与渐进式 Agent 检索策略",
+      "kind": "pipeline",
+      "license": "MIT",
+      "stage": [
+        "asset-sourcing"
+      ],
+      "tags": [
+        "pipeline",
+        "optimization"
+      ],
+      "sources": [
+        "https://github.com/open-era/OpenAssets"
+      ],
+      "updated": "2027-01-01",
+      "summary": "面对数十 GB 的外部资产库，采用“Tier 0 云端元数据目录 + 单件直链按需拉取 + 派单前强制 query 查库”，实现本机 0 B 冗余占盘且绝不遗忘已收藏资源。",
+      "path": "entries/pipelines/tier0-zero-local-storage.md"
+    },
+    {
+      "id": "00gamedevs-vfx-library",
+      "title": "00vchannel/00GameDevs-VFX-Library — 109 个零贴图纯 GLSL Three.js 特效",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "gameplay-vfx"
+      ],
+      "tags": [
+        "threejs",
+        "vfx",
+        "stylized",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/00vchannel/00GameDevs-VFX-Library"
+      ],
+      "updated": "2027-01-01",
+      "summary": "109 个零贴图、零 GLB 的纯代码 Three.js GLSL 特效库（含 GPU 负载评级），其中的 smoke/、environment/ 与 vortices/ 可按单文件抽用于炊烟、贴地雾、手绘草浪与落叶漩涡。",
+      "path": "entries/water-vfx/00gamedevs-vfx-library.md"
+    },
+    {
+      "id": "caustic-volume",
+      "title": "ScottieFox/caustic-volume — 微缩水缸折射与桌面焦散",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "engine-water"
+      ],
+      "tags": [
+        "threejs",
+        "webgpu",
+        "water",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/ScottieFox/caustic-volume"
+      ],
+      "updated": "2027-01-01",
+      "summary": "面向微缩切面水箱（Diorama Water Tank）的实时折射与水底/外部桌面焦散投影 MIT 开源实现。",
+      "path": "entries/water-vfx/caustic-volume.md"
+    },
+    {
+      "id": "cozywater",
+      "title": "LeanEntropy/cozywater — WebGPU/TSL & WebGL2 风格化水体引擎",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "engine-water"
+      ],
+      "tags": [
+        "threejs",
+        "webgpu",
+        "water",
+        "stylized",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/LeanEntropy/cozywater"
+      ],
+      "updated": "2027-01-01",
+      "summary": "Three.js r187+ 开源风格化水体核心，内置 Web Worker 2D 岸线 SDF、上冲回落拍浪、Voronoi 蕾丝泡沫、湿沙变暗变干、平面反射与浮力查询，自带海/湖/河/池 4 预设。",
+      "path": "entries/water-vfx/cozywater.md"
+    },
+    {
+      "id": "groundsjs-suite",
+      "title": "maxliebscher/GroundsJS 生态（含 AllWeatherJS / WateryJS / WeedsJS / KonstruktJS）",
+      "kind": "water-vfx",
+      "license": "Apache-2.0 / MIT",
+      "stage": [
+        "engine-terrain",
+        "engine-weather"
+      ],
+      "tags": [
+        "threejs",
+        "webgpu",
+        "terrain",
+        "weather",
+        "water",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/maxliebscher/GroundsJS",
+        "https://github.com/maxliebscher/AllWeatherJS",
+        "https://github.com/maxliebscher/WateryJS",
+        "https://github.com/maxliebscher/KonstruktJS"
+      ],
+      "updated": "2027-01-01",
+      "summary": "Three.js r185–r188 WebGPU/WebGL2 地表与天气工具集：GroundsJS reactive 支持实时脚印与雪道压痕，AllWeatherJS 覆盖晴雨雪风暴与声景，WateryJS 覆盖河湖冰面，KonstruktJS 可导出木结构 GLB 白盒。",
+      "path": "entries/water-vfx/groundsjs-suite.md"
+    },
+    {
+      "id": "poseidon",
+      "title": "owenyuwono/poseidon — WebGPU Compute + TSL 海洋与青绿 SSS",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "engine-water"
+      ],
+      "tags": [
+        "threejs",
+        "webgpu",
+        "water",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/owenyuwono/poseidon"
+      ],
+      "updated": "2027-01-01",
+      "summary": "Three.js WebGPU Compute + TSL 海洋渲染参考，主打 Jacobian 浪尖白沫累积消散、GGX 太阳碎光、电介质 Fresnel 与热带青绿次表面散射（SSS）。",
+      "path": "entries/water-vfx/poseidon.md"
+    },
+    {
+      "id": "splishsplash",
+      "title": "SPlisHSPlasH + blender-sequence-loader — 离线 SPH 粒子流体解算器",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "offline-vfx"
+      ],
+      "tags": [
+        "water",
+        "blender",
+        "vfx",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/InteractiveComputerGraphics/SPlisHSPlasH",
+        "https://github.com/InteractiveComputerGraphics/blender-sequence-loader"
+      ],
+      "updated": "2027-01-01",
+      "summary": "C++/Python 离线 2D/3D SPH 粒子流体模拟引擎（含 6 种不可压缩求解器与液固耦合），配 MIT Blender 懒加载插件，仅作离线烘焙/宣发参考，不支持 Web 实时运行。",
+      "path": "entries/water-vfx/splishsplash.md"
+    },
+    {
+      "id": "three-quarks",
+      "title": "Alchemist0823/three.quarks — Three.js 专业粒子 VFX 系统",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "gameplay-vfx"
+      ],
+      "tags": [
+        "threejs",
+        "vfx",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/Alchemist0823/three.quarks"
+      ],
+      "updated": "2027-01-01",
+      "summary": "成熟的 Three.js 粒子 VFX 引擎（1.65k★，MIT），用于水花飞沫、萤火虫、浮尘、落叶、飘雪等特效，避免反复手写脆弱粒子系统。",
+      "path": "entries/water-vfx/three-quarks.md"
+    }
+  ]
+}
