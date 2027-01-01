@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 41,
+  "entry_count": 42,
   "entries": [
     {
       "id": "mv-adapter",
@@ -722,6 +722,29 @@
       "updated": "2027-01-01",
       "summary": "面向微缩切面水箱（Diorama Water Tank）的实时折射与水底/外部桌面焦散投影 MIT 开源实现。",
       "path": "entries/water-vfx/caustic-volume.md"
+    },
+    {
+      "id": "cloud-lab",
+      "title": "lovisdotio/cloud-lab — MIT 零依赖实时体积云引擎（椭球 SDF 侵蚀 + 3D 光照缓存 + 多瓣散射）",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "engine-weather",
+        "release-marketing"
+      ],
+      "tags": [
+        "vfx",
+        "weather",
+        "webgpu",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/lovisdotio/cloud-lab",
+        "https://cloud-lab-lovis.vercel.app/"
+      ],
+      "updated": "2027-01-01",
+      "summary": "零构建/零依赖 MIT 开源 WebGL2 实时体积云渲染器（1,078★），8 种云形 × 7 种光照预设；采用椭球 Smooth Union SDF 骨架 + 3D Worley 侵蚀 + 3D 光照缓存 + 多瓣 HG 银边 + Wrenninge 三阶多重散射 + Direct/Sky/Bounce 光谱分离，可抽取约 15 行核心 TSL 公式打造微缩悬停天气云。",
+      "path": "entries/water-vfx/cloud-lab.md"
     },
     {
       "id": "cozywater",
