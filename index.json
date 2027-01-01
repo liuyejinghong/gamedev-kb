@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 37,
+  "entry_count": 39,
   "entries": [
     {
       "id": "mv-adapter",
@@ -729,6 +729,28 @@
       "path": "entries/water-vfx/groundsjs-suite.md"
     },
     {
+      "id": "intertidal-webgpu",
+      "title": "jeantimex/Intertidal — 实时 WebGPU/WGSL 潮间带水体、三态白波与湿岩模拟",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "engine-water"
+      ],
+      "tags": [
+        "webgpu",
+        "water",
+        "vfx",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/jeantimex/Intertidal",
+        "https://jeantimex.github.io/Intertidal/"
+      ],
+      "updated": "2027-01-01",
+      "summary": "纯 WGSL/WebGPU 实时潮间带水体模拟开源仓（MIT），实现岩岸浅水折射、焦散、Bubble/Foam/Spray 三态拍岸白波与岩石湿润度渐变记忆，也是 symplect3d 潮池白波设计的直接灵感来源。",
+      "path": "entries/water-vfx/intertidal-webgpu.md"
+    },
+    {
       "id": "poseidon",
       "title": "owenyuwono/poseidon — WebGPU Compute + TSL 海洋与青绿 SSS",
       "kind": "water-vfx",
@@ -770,6 +792,28 @@
       "updated": "2027-01-01",
       "summary": "C++/Python 离线 2D/3D SPH 粒子流体模拟引擎（含 6 种不可压缩求解器与液固耦合），配 MIT Blender 懒加载插件，仅作离线烘焙/宣发参考，不支持 Web 实时运行。",
       "path": "entries/water-vfx/splishsplash.md"
+    },
+    {
+      "id": "symplect3d",
+      "title": "tuzuminami/symplect3d — 纯 Rust 离线物理与岩岸潮池白波引擎（含水体算法配方）",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "engine-water",
+        "release-marketing"
+      ],
+      "tags": [
+        "water",
+        "vfx",
+        "physics",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/tuzuminami/symplect3d"
+      ],
+      "updated": "2027-01-01",
+      "summary": "零 CUDA 纯 Rust 离线物理与光线步进渲染器（MIT），在纯 CPU 即可渲染带折射鹅卵石、柔边焦散、三态白波与湿岩记忆的岩岸潮池（960×540 约 3.5 秒/帧）；不适合直接做 60fps 实时运行，但其白波/湿岩/焦散/防闪烁公式与离线宣传背景渲染极有价值。",
+      "path": "entries/water-vfx/symplect3d.md"
     },
     {
       "id": "three-quarks",
