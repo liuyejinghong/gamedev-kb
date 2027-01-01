@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 35,
+  "entry_count": 36,
   "entries": [
     {
       "id": "mv-adapter",
@@ -478,6 +478,30 @@
       "updated": "2027-01-01",
       "summary": "3k★ MIT 无中心服务器浏览器端 P2P 联机库，适合好友串门、双人协作、派对/桌游小游戏极速原型验证。",
       "path": "entries/engines/trystero.md"
+    },
+    {
+      "id": "heightfield-hiz-gi-probes-webgl2",
+      "title": "顶视高度图 Hi-Z 步进 + 慢速更新 L1 SH 探针低开销实时 GI 思路（无 RTX）",
+      "kind": "pipeline",
+      "license": "All-Rights-Reserved-Concept-Only",
+      "stage": [
+        "engine-lighting",
+        "release-optimization"
+      ],
+      "tags": [
+        "optimization",
+        "pipeline",
+        "terrain",
+        "water",
+        "license-risk"
+      ],
+      "sources": [
+        "https://x.com/davidb_mt/status/2138601497424445843",
+        "https://island.davidbalzan.com/?seed=5"
+      ],
+      "updated": "2027-01-01",
+      "summary": "拆解无 RTX 浏览器实时 GI 的低开销原理：非硬件三角形光追，而是 2.5D 高度图 Max-Height 金字塔 DDA 步进 + 慢速更新 L1 SH 探针 + 半分辨率 À-Trous 时域降噪；原 Demo 无开源许可，严禁拷源码，仅借鉴图形学架构与 Tile GPU 帧率降级策略。",
+      "path": "entries/pipelines/heightfield-hiz-gi-probes-webgl2.md"
     },
     {
       "id": "minigame-iaa-launch-and-retention",

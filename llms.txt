@@ -11,7 +11,7 @@ Curated, license-verified indie game development knowledge base (Web3D/Three.js,
 4. If querying remotely without running Python, read `index.json` first, select 1-3 `path` values, then fetch only those Markdown files.
 
 ## Quick Metadata
-- Total entries: 35
+- Total entries: 36
 - Metadata index: index.json
 - Human catalog: INDEX.md
 - Controlled tags: vocab/tags.json
