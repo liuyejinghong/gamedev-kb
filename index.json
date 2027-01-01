@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 44,
+  "entry_count": 45,
   "entries": [
     {
       "id": "mv-adapter",
@@ -615,6 +615,36 @@
       "updated": "2027-01-01",
       "summary": "拆解 WebGPU 地表低开销立体化配方：零新增三角形，仅靠 Albedo + Height 图做 6 步视线 POM + 4 步太阳方向模糊高度图软自阴影，实测 M1 Pro 平视 +0.2ms / 满屏俯视 +0.7ms；原项目闭源，仅按公有经典图形学算法在 TSL 中独立实现，并须做好距离衰减与未开 TAA 时的防闪烁替代。",
       "path": "entries/pipelines/pom-self-shadow-terrain-webgpu.md"
+    },
+    {
+      "id": "shadeland-island-webgpu-lookdev",
+      "title": "Island (@xyzpixels) vs Shadeland (MIT)：从手绘海岛跃迁至浏览器实时 WebGPU 迪士尼级实景的 6 大底层公式与 CC0 热带素材白名单",
+      "kind": "pipeline",
+      "license": "MIT-and-CC0-Reference-Only",
+      "stage": [
+        "concept-lookdev",
+        "asset-production",
+        "engine-rendering"
+      ],
+      "tags": [
+        "webgpu",
+        "terrain",
+        "water",
+        "weather",
+        "assets-3d",
+        "cc0",
+        "mit-apache",
+        "license-risk",
+        "pipeline"
+      ],
+      "sources": [
+        "https://github.com/xikhar/shadeland",
+        "https://github.com/t9t9/Island",
+        "https://t9t9.github.io/Island/"
+      ],
+      "updated": "2027-01-01",
+      "summary": "同一套岛屿地形骨架下，将手绘 WebGL2（xikhar/shadeland，MIT）升级为扫描 PBR（26 Poly Haven CC0 + 10 ambientCG CC0）+ 4 级 CSM 软阴影 + GTAO 接触暗角 + ACES + 物理浅水焦散与全局雨湿/法线积雪材质联动（t9t9/Island，无 LICENSE 禁抄源码），即使零动物也能直出电影级写实微缩质感。",
+      "path": "entries/pipelines/shadeland-island-webgpu-lookdev.md"
     },
     {
       "id": "single-toggle-lookdev-calibration",
