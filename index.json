@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 36,
+  "entry_count": 37,
   "entries": [
     {
       "id": "mv-adapter",
@@ -314,6 +314,33 @@
       "updated": "2027-01-01",
       "summary": "轻量 MIT 实时参数面板，用于在独立实验室中逐层开关和微调太阳角、水色、雾效与 Bloom，调定后导出 JSON 预设。",
       "path": "entries/engines/lil-gui.md"
+    },
+    {
+      "id": "pixel-worlds-webgpu-tsl-qa",
+      "title": "aimrdy/pixel-worlds — Three.js 0.188 WebGPU/TSL 动态合批与闪烁热力图 QA 工具链",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "engine-core",
+        "qa-gate",
+        "release-optimization"
+      ],
+      "tags": [
+        "threejs",
+        "webgpu",
+        "terrain",
+        "stylized",
+        "optimization",
+        "desktop-native",
+        "pipeline",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/aimrdy/pixel-worlds"
+      ],
+      "updated": "2027-01-01",
+      "summary": "MIT 协议 Three.js 0.188 WebGPU/TSL 微缩浮岛模板（配 Tauri v2 壳）；视觉属代码拼积木不照抄，但 cel/rig.js GPU 矩阵数组动态合批、固定 6 灯零重编译及 jitter.mjs 40 帧闪烁热力图 QA 极值借鉴。",
+      "path": "entries/engines/pixel-worlds-webgpu-tsl-qa.md"
     },
     {
       "id": "procedural-island-skills",
