@@ -11,12 +11,12 @@ Curated, license-verified indie game development knowledge base (Web3D/Three.js,
 4. If querying remotely without running Python, read `index.json` first, select 1-3 `path` values, then fetch only those Markdown files.
 
 ## Quick Metadata
-- Total entries: 32
+- Total entries: 35
 - Metadata index: index.json
 - Human catalog: INDEX.md
 - Controlled tags: vocab/tags.json
 - Synonyms: vocab/synonyms.json
-- Available tags: ai-3d, assets-2d, assets-3d, audio, blender, cc0, desktop-native, license-risk, mit-apache, multiplayer, optimization, physics, pipeline, stylized, terrain, threejs, vfx, water, weather, webgpu
+- Available tags: ai-3d, assets-2d, assets-3d, audio, blender, cc0, desktop-native, license-risk, minigame, mit-apache, multiplayer, optimization, physics, pipeline, stylized, terrain, threejs, vfx, water, weather, webgpu
 
 ## Critical License Blacklist (Check before recommending tools)
 - hunyuan3d-open-weights-geo-ban: 开源权重版 Hunyuan3D-2/2.1（含 Paint）原版协议明确排除欧盟、英国与韩国，并禁止在排除地域分发其生成产物（Output）；面向全球发行禁用自托管开源权重，须改用云端商用 API 或 MIT/Apache-2.0 方案。 (entries/blacklist/hunyuan3d-open-weights-geo-ban.md)

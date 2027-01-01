@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 32,
+  "entry_count": 35,
   "entries": [
     {
       "id": "mv-adapter",
@@ -213,6 +213,29 @@
       "updated": "2027-01-01",
       "summary": "MIT 协议 Three.js 阻尼相机控制器，支持平滑飞镜特写、惯性阻尼轨道缩放与严格防穿地边界。",
       "path": "entries/engines/camera-controls.md"
+    },
+    {
+      "id": "dsh-game-studio",
+      "title": "ZSeven-W/dsh-game-studio + dsh-crew — MIT 多渠道小游戏导出、压包与无头试玩工具链",
+      "kind": "engine",
+      "license": "MIT",
+      "stage": [
+        "release-optimization",
+        "qa-gate"
+      ],
+      "tags": [
+        "minigame",
+        "optimization",
+        "pipeline",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/ZSeven-W/dsh-game-studio",
+        "https://github.com/ZSeven-W/dsh-crew"
+      ],
+      "updated": "2027-01-01",
+      "summary": "MIT 开源小游戏工程脚手架（1,378★，rc.14），覆盖微信/抖音/小红书/B站/TapTap H5 五渠道导出、设备安全区预览、4MB 资源压包与 window.__autoplay 无头自动试玩；另含 dsh-crew 多 Agent 防崩护栏。",
+      "path": "entries/engines/dsh-game-studio.md"
     },
     {
       "id": "gltf-transform",
@@ -455,6 +478,50 @@
       "updated": "2027-01-01",
       "summary": "3k★ MIT 无中心服务器浏览器端 P2P 联机库，适合好友串门、双人协作、派对/桌游小游戏极速原型验证。",
       "path": "entries/engines/trystero.md"
+    },
+    {
+      "id": "minigame-iaa-launch-and-retention",
+      "title": "个人免版号小游戏过审、IAA 变现与首关 30 秒留存实操 SOP",
+      "kind": "pipeline",
+      "license": "MIT",
+      "stage": [
+        "release-distribution",
+        "gameplay-ux"
+      ],
+      "tags": [
+        "minigame",
+        "pipeline"
+      ],
+      "sources": [
+        "https://x.com/finiyang/status/2123725927414972793",
+        "https://github.com/ZSeven-W/dsh-game-studio"
+      ],
+      "updated": "2027-01-01",
+      "summary": "基于已过审线上 3D 小游戏实证的免版号全流程 SOP：纯中文名+零内购纯 IAA、简称留空省改名额度、两步聚光灯首关引导、激励视频优先于插屏、无广告 ID 自动限免兜底与 11 张真机提审图红线。",
+      "path": "entries/pipelines/minigame-iaa-launch-and-retention.md"
+    },
+    {
+      "id": "mobile-webgl-survival-checklist",
+      "title": "移动端 H5 / 微信小游戏 5 大真机隐形杀手体检清单",
+      "kind": "pipeline",
+      "license": "MIT",
+      "stage": [
+        "qa-gate",
+        "release-optimization"
+      ],
+      "tags": [
+        "minigame",
+        "optimization",
+        "audio",
+        "pipeline"
+      ],
+      "sources": [
+        "https://x.com/finiyang/status/2123725927414972793",
+        "https://github.com/ZSeven-W/dsh-game-studio"
+      ],
+      "updated": "2027-01-01",
+      "summary": "避免“桌面浏览器跑绿、手机真机白屏/全哑/遮挡”的 5 项硬检清单：单 WebGL 上下文、沙箱全局对象、胶囊/灵动岛安全区、iPhone 静音键音频兜底与 4 MB 主包体积红线。",
+      "path": "entries/pipelines/mobile-webgl-survival-checklist.md"
     },
     {
       "id": "single-toggle-lookdev-calibration",

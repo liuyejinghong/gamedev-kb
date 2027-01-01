@@ -18,6 +18,7 @@
     "multiplayer": "P2P 联机与多人交互",
     "desktop-native": "轻量原生桌面端/动态壁纸打包运行时",
     "pipeline": "独立游戏工业制作方法论与 QA 门禁",
+    "minigame": "微信/抖音/小红书等小游戏免版号过审、IAA 变现与多端打包",
     "license-risk": "商用版权红线、地域限制与拉黑排雷",
     "cc0": "CC0 免署名可商用公共领域资源",
     "mit-apache": "MIT / Apache-2.0 / Zlib 商业友好开源代码"

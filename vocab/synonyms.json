@@ -30,5 +30,11 @@
   "版权": ["license-risk", "blacklist"],
   "黑名单": ["license-risk", "blacklist"],
   "排雷": ["license-risk", "blacklist"],
+  "小游戏": ["minigame", "optimization", "pipeline"],
+  "微信": ["minigame", "optimization"],
+  "过审": ["minigame", "pipeline"],
+  "变现": ["minigame", "pipeline"],
+  "广告": ["minigame", "pipeline"],
+  "引导": ["pipeline", "minigame"],
   "工作流": ["pipeline", "lookdev", "qa"]
 }
