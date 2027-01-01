@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 43,
+  "entry_count": 44,
   "entries": [
     {
       "id": "mv-adapter",
@@ -505,6 +505,26 @@
       "updated": "2027-01-01",
       "summary": "3k★ MIT 无中心服务器浏览器端 P2P 联机库，适合好友串门、双人协作、派对/桌游小游戏极速原型验证。",
       "path": "entries/engines/trystero.md"
+    },
+    {
+      "id": "disney-film-grade-prompting",
+      "title": "迪士尼/皮克斯 3D 电影正片级 Prompt 工程实战指南（避塑料盲盒毒词 + Hyperion 光学词汇）",
+      "kind": "pipeline",
+      "license": "Public-Best-Practice",
+      "stage": [
+        "concept-lookdev"
+      ],
+      "tags": [
+        "stylized",
+        "pipeline",
+        "ai-3d"
+      ],
+      "sources": [
+        "https://ai.google.dev/gemini-api/docs/image-generation"
+      ],
+      "updated": "2027-01-01",
+      "summary": "拆解为何写 Disney/Pixar style、cute diorama、octane render 必出廉价塑料盲盒/手游图标味，沉淀「零毒词 + 摄影机光学 + Hyperion 路径追踪/SSS/湿沙薄膜反射 + 90% 写实自然×10% 角色艺术化 + 地质剖面宏大尺度」自然语言电影分镜 Prompt 骨架（特别适配 Nano Banana / Gemini 原生图像生成）。",
+      "path": "entries/pipelines/disney-film-grade-prompting.md"
     },
     {
       "id": "heightfield-hiz-gi-probes-webgl2",
