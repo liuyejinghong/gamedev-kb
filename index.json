@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 45,
+  "entry_count": 50,
   "entries": [
     {
       "id": "mv-adapter",
@@ -22,6 +22,30 @@
       "updated": "2027-01-01",
       "summary": "ICCV 2025 开源多视角一致 3D 贴图生成与重绘管线（Apache-2.0，1.3k★），10–14GB 显存可跑免费 Colab T4，配 RealESRGAN + LaMa 补洞，适合将干净白模重绘为统一手绘风格 Albedo。",
       "path": "entries/assets/mv-adapter.md"
+    },
+    {
+      "id": "nvidia-simready-assets",
+      "title": "NVIDIA SimReady Assets：506 GB / 3,285 件 CC BY 4.0 OpenUSD 写实 3D 道具库与免登语义搜索 API",
+      "kind": "asset",
+      "license": "CC-BY-4.0",
+      "stage": [
+        "asset-production"
+      ],
+      "tags": [
+        "assets-3d",
+        "blender",
+        "optimization",
+        "pipeline"
+      ],
+      "sources": [
+        "https://huggingface.co/datasets/nvidia/simready-assets",
+        "https://huggingface.co/spaces/nvidia/simready-central",
+        "https://nvidia-simready-central.hf.space/docs",
+        "https://docs.omniverse.nvidia.com/simready/latest/simready-central.html"
+      ],
+      "updated": "2027-01-02",
+      "summary": "NVIDIA 在 Hugging Face 开源的 3,285 件（约 506 GB）高精度 OpenUSD + PBR 写实生活/工具/工业 3D 道具库（主仓 CC BY 4.0 可商用），配套免登录语义与包围盒尺寸搜索 API，适合零本地占用按需单件提取后经 Blender 转 GLB + KTX2 压包复用。",
+      "path": "entries/assets/nvidia-simready-assets.md"
     },
     {
       "id": "openassets",
@@ -174,6 +198,29 @@
       "updated": "2027-01-01",
       "summary": "Sand3D 仅程序化代码(Apache-2.0)与资产数据集(CC BY 4.0)可商用且仅达 CAD 灰盒水准；其配套 Dust AI 权重为 CC BY-NC 4.0 严禁商用。",
       "path": "entries/blacklist/sand3d-dust-nc-weights.md"
+    },
+    {
+      "id": "supra-tex-nc-deps-and-mit-3d-gems",
+      "title": "SUPRA-Tex 商用协议排雷（端到端含 3 项非商用依赖）与上游两大纯 MIT 3D 底座（TRELLIS.2-4B / Pixal3D）",
+      "kind": "blacklist",
+      "license": "Mixed-NC-Blocked-EndToEnd",
+      "stage": [
+        "asset-production"
+      ],
+      "tags": [
+        "ai-3d",
+        "license-risk",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/Supra-3D/SUPRA-Tex",
+        "https://huggingface.co/supra3d/supra-tex",
+        "https://huggingface.co/microsoft/TRELLIS.2-4B",
+        "https://github.com/TencentARC/Pixal3D"
+      ],
+      "updated": "2027-01-02",
+      "summary": "社区宣传常将 SUPRA-Tex 简称为“MIT 开源 7 秒图生 3D”，但实核其 THIRD_PARTY_NOTICES 与上游模型卡后发现端到端 infer.py 强依赖 Qwen-Image-2.1（非商用研究协议）、MoGe-2（CC-BY-NC-SA）与 Sprint3D（CC BY-NC），且 7–8 秒需 3×A100 80GB 多卡；商业主线禁用其端到端管线，可单独采用其上游核验的纯 MIT 底座 microsoft/TRELLIS.2-4B 与 TencentARC/Pixal3D。",
+      "path": "entries/blacklist/supra-tex-nc-deps-and-mit-3d-gems.md"
     },
     {
       "id": "wfc-sample-images-non-mit",
@@ -527,6 +574,35 @@
       "path": "entries/pipelines/disney-film-grade-prompting.md"
     },
     {
+      "id": "gamedesignmap-aesthetics-and-20-pitfalls",
+      "title": "去口述化游戏美学定义框架（gamedesignmap 90 原型 × 4 桶色比）与 AI 3D 排雷 20 条门禁",
+      "kind": "pipeline",
+      "license": "Reference-Knowledge",
+      "stage": [
+        "concept-lookdev",
+        "asset-production",
+        "engine-rendering",
+        "qa-review"
+      ],
+      "tags": [
+        "stylized",
+        "pipeline",
+        "optimization",
+        "terrain",
+        "audio",
+        "threejs"
+      ],
+      "sources": [
+        "https://gamedesignmap.com/",
+        "https://x.com/noahduck283/status/2138996413635658187",
+        "https://x.com/noahduck283/status/2138970552337604613",
+        "https://x.com/noahduck283/status/2136002183866863973"
+      ],
+      "updated": "2027-01-02",
+      "summary": "解决 AI 做游戏“靠口述定美学导致画风震荡”与“塑料/穿帮/包体失控”的系统规范：采用 8 轴视觉识别 + 4 桶定量色比（100% 合计）+ 去 IP 名风格包 + 3 步盲审门禁（黑白去色/全时段对比/色盘吸管），并沉淀 16 条可直接绑定 P1–P4 工序的 3D 质量排雷门禁。",
+      "path": "entries/pipelines/gamedesignmap-aesthetics-and-20-pitfalls.md"
+    },
+    {
       "id": "heightfield-hiz-gi-probes-webgl2",
       "title": "顶视高度图 Hi-Z 步进 + 慢速更新 L1 SH 探针低开销实时 GI 思路（无 RTX）",
       "kind": "pipeline",
@@ -846,6 +922,30 @@
       "path": "entries/water-vfx/groundsjs-suite.md"
     },
     {
+      "id": "instanced-grass-lod-wind",
+      "title": "60fps 零 Alpha-Discard 三档 LOD 草海配方（csdjk/GameDev-AI instanced-grass）",
+      "kind": "water-vfx",
+      "license": "Reference-Math-Port-to-TSL",
+      "stage": [
+        "engine-rendering"
+      ],
+      "tags": [
+        "threejs",
+        "webgpu",
+        "terrain",
+        "vfx",
+        "stylized",
+        "optimization"
+      ],
+      "sources": [
+        "https://github.com/csdjk/GameDev-AI",
+        "https://x.com/lichanglong6/status/2138965050505498746"
+      ],
+      "updated": "2027-01-02",
+      "summary": "面向移动与桌面 60fps 的实例化草海渲染配方：3 档共享草根前缀 LOD + 远景 fwidth 抗锯齿程序条纹（零 alpha discard）、根锚定弧长守恒二次风浪、斜旋双层风场防排队闪烁、地表吸色与树荫冷天光/叶尖暖逆光分离；原仓为 WebGL GLSL，建议将核心 ~50 行数学原生移植为 three@0.188 TSL 模块。",
+      "path": "entries/water-vfx/instanced-grass-lod-wind.md"
+    },
+    {
       "id": "intertidal-webgpu",
       "title": "jeantimex/Intertidal — 实时 WebGPU/WGSL 潮间带水体、三态白波与湿岩模拟",
       "kind": "water-vfx",
@@ -975,6 +1075,30 @@
       "updated": "2027-01-01",
       "summary": "成熟的 Three.js 粒子 VFX 引擎（1.65k★，MIT），用于水花飞沫、萤火虫、浮尘、落叶、飘雪等特效，避免反复手写脆弱粒子系统。",
       "path": "entries/water-vfx/three-quarks.md"
+    },
+    {
+      "id": "three-waterworks",
+      "title": "voyager-so/three-waterworks：对齐 three@0.188 的双协议 MIT/Apache-2.0 WGSL 开放海域、湿沙与浮力水体库",
+      "kind": "water-vfx",
+      "license": "MIT OR Apache-2.0",
+      "stage": [
+        "engine-rendering"
+      ],
+      "tags": [
+        "threejs",
+        "webgpu",
+        "water",
+        "physics",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/voyager-so/three-waterworks",
+        "https://www.npmjs.com/package/three-waterworks",
+        "https://voyager-so.github.io/three-waterworks/"
+      ],
+      "updated": "2027-01-02",
+      "summary": "面向 three@0.188 的双协议（MIT OR Apache-2.0）WebGPU/WGSL 写实水体库，支持卷浪破碎、湿沙压暗、船体浮力、4 层光子焦散与河流瀑布；但主解算强绑原生 WGSL 且无微缩玻璃切壁，当前微缩盒场景建议保留 cozywater 并按 MIT 抽用其浮力/湿沙/冲刷模块，开放海域写实项目可直接整套复用。",
+      "path": "entries/water-vfx/three-waterworks.md"
     }
   ]
 }
