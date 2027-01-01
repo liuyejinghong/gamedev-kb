@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 39,
+  "entry_count": 40,
   "entries": [
     {
       "id": "mv-adapter",
@@ -657,6 +657,28 @@
       "updated": "2027-01-01",
       "summary": "109 个零贴图、零 GLB 的纯代码 Three.js GLSL 特效库（含 GPU 负载评级），其中的 smoke/、environment/ 与 vortices/ 可按单文件抽用于炊烟、贴地雾、手绘草浪与落叶漩涡。",
       "path": "entries/water-vfx/00gamedevs-vfx-library.md"
+    },
+    {
+      "id": "anywater",
+      "title": "apekshik/anywater — UE/Blender/Three.js 跨引擎四级联 FFT 海面、水下焦散与退潮泡沫",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "engine-water"
+      ],
+      "tags": [
+        "threejs",
+        "water",
+        "vfx",
+        "blender",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/apekshik/anywater"
+      ],
+      "updated": "2027-01-01",
+      "summary": "MIT 开源跨引擎海面项目（UE 5.8 + Blender 5.2 + Three.js r180 WebGL2/GLSL3），实现四级联 GPU FFT 开阔海面、Harbor 微浪预设、水下 Snell 窗与体积光、以及基于 Web Worker 的退潮沙地湿度与泡沫残留模型；偏重桌面 WebGL2（22 RTT pass），适合作为算法/参数参考与跨品类储备。",
+      "path": "entries/water-vfx/anywater.md"
     },
     {
       "id": "caustic-volume",
