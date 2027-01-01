@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "entry_count": 42,
+  "entry_count": 43,
   "entries": [
     {
       "id": "mv-adapter",
@@ -837,6 +837,30 @@
       "updated": "2027-01-01",
       "summary": "Three.js WebGPU Compute + TSL 海洋渲染参考，主打 Jacobian 浪尖白沫累积消散、GGX 太阳碎光、电介质 Fresnel 与热带青绿次表面散射（SSS）。",
       "path": "entries/water-vfx/poseidon.md"
+    },
+    {
+      "id": "raysynapse-water-primitives",
+      "title": "georgevibing/raysynapse — MIT C++23/Slang 渲染器及其 95 行无状态水体着色原语",
+      "kind": "water-vfx",
+      "license": "MIT",
+      "stage": [
+        "engine-water",
+        "engine-weather"
+      ],
+      "tags": [
+        "water",
+        "vfx",
+        "webgpu",
+        "physics",
+        "mit-apache"
+      ],
+      "sources": [
+        "https://github.com/georgevibing/raysynapse",
+        "https://raysynapse.com/"
+      ],
+      "updated": "2027-01-01",
+      "summary": "活跃的 MIT 开源 C++23 + Slang 跨端渲染器（DX12/Vulkan/WebGPU，368★，0.1.0-alpha）；虽不宜直接替换 Three.js 运行时，但其 95 行无状态 water-detail.slang（斜率方差 Specular AA、Voronoi 双近邻泡沫网）、零 FBO 雨滴涟漪 ringSlope()、远景法线压平与阵风碎光可直接翻译进 TSL/GLSL。",
+      "path": "entries/water-vfx/raysynapse-water-primitives.md"
     },
     {
       "id": "splishsplash",
