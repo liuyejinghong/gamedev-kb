@@ -71,25 +71,28 @@
     },
     {
       "id": "quixel-megascans-polyhaven",
-      "title": "Quixel Megascans (Fab) & Poly Haven — 写实扫描母材与 CC0 HDRI/桌木库",
+      "title": "Quixel Megascans (Fab 永久免费) & Poly Haven — 3A 扫描母材与 CC0 桌木/HDRI",
       "kind": "asset",
       "license": "Fab-Standard-Free / CC0-1.0",
       "stage": [
-        "asset-sourcing"
+        "asset-sourcing",
+        "asset-production"
       ],
       "tags": [
         "cc0",
         "assets-3d",
         "assets-2d",
         "terrain",
-        "blender"
+        "blender",
+        "stylized"
       ],
       "sources": [
-        "https://www.fab.com/sellers/Quixel%20Megascans",
+        "https://www.fab.com/sellers/Quixel%20Megascans?is_free=1",
+        "https://quixel.com/news/update-megascans-are-going-free-again",
         "https://polyhaven.com/"
       ],
       "updated": "2027-01-01",
-      "summary": "免费商用扫描母材与 HDRI 首选（Megascans Fab Standard 不锁 Unreal；Poly Haven 全 CC0）；用于风格化建筑前必须做频率分离去高频写实噪点。",
+      "summary": "Epic 已于 2026-11-05 恢复 Quixel Megascans 全库在 Fab 永久免费（Personal/Pro 均 $0，不锁 Unreal，允许 Three.js/Blender/Godot 商用、修改与 AI 训练）；优先选 Closed mesh + glTF Mid 精度，经 Blender 风格化改造转迪士尼 3D。",
       "path": "entries/assets/quixel-megascans-polyhaven.md"
     },
     {
